@@ -10,7 +10,7 @@ Postkey automates Instagram comments and DMs (comment-to-DM, keyword triggers, f
 | --- | --- | --- |
 | [Rabbithole-llc/postkey-mcp](https://github.com/Rabbithole-llc/postkey-mcp) | Remote MCP server (`https://postkey.pro/api/mcp`) with Streamable HTTP and OAuth 2.1 for ChatGPT, Claude, Cursor, and other AI agents | [MCP docs](https://postkey.pro/docs/mcp) |
 | [Rabbithole-llc/postkey-claude-plugin](https://github.com/Rabbithole-llc/postkey-claude-plugin) | Official Postkey plugin for Claude (six skills + `.mcp.json`) | [Claude guide](https://postkey.pro/ai-agents/claude) |
-| [Rabbithole-llc/n8n-nodes-postkey](https://github.com/Rabbithole-llc/n8n-nodes-postkey) | Published `n8n-nodes-postkey` community node for n8n workflows and Standard Webhooks triggers | [REST API docs](https://postkey.pro/docs/api) |
+| [Rabbithole-llc/n8n-nodes-postkey](https://github.com/Rabbithole-llc/n8n-nodes-postkey) | Published `n8n-nodes-postkey` community node for n8n workflows and Standard Webhooks triggers | [n8n docs](https://postkey.pro/docs/n8n) |
 
 ## Documentation & references
 
