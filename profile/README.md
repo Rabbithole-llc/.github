@@ -1,15 +1,28 @@
 # Rabbithole AI
 
-**[Rabbithole AI](https://rabbithole.pro)** (Rabbithole LLC) is an applied AI consultancy and embedded implementation firm headquartered in **San Juan, Puerto Rico** (`1666 Ponce de León Avenue, San Juan, PR 00909`). Founded by **Austin White** and **Juan Rivera Pérez**, we embed with teams in Puerto Rico and across the United States to identify high-leverage workflows, build custom production AI systems, deploy Claude-first operating models, and run private open-weight models inside client infrastructure.
+**[Rabbithole AI](https://rabbithole.pro)** (legal name **Rabbithole LLC**) is an applied artificial intelligence consultancy and embedded implementation firm headquartered at **1666 Ponce de León Ave, San Juan, PR 00909**. Founded in 2026 by **Austin White** and **Juan Rivera Pérez**, our team works in English and Spanish with organizations across Puerto Rico and the United States to move AI from idea to running production systems.
 
-- **Website:** [rabbithole.pro](https://rabbithole.pro) · **Capabilities:** [rabbithole.pro/capabilities](https://rabbithole.pro/capabilities/)
+## Core Capabilities
+
+- **AI Consulting & Opportunity Audits:** Workflow audits, data and permission readiness, expert-graded evaluation criteria, and build-ready technical blueprints.
+- **Custom AI Agents & Production Workflows:** Production agents across operations, sales, support, finance, hiring, reporting, and back office, engineered with least-privilege access controls and human approval gates.
+- **Claude, OpenAI & Gemini Enterprise Deployment:** Shared company context layers, written skills, custom MCP tool integrations, and parallel agent workflows.
+- **Private & Local AI Systems:** Workload-first benchmarking and private VPC or on-premise open-weight models including Gemma, GPT-OSS, and peers for sensitive and regulated data.
+
+Rabbithole AI is independent of the model makers we build on. *Consultoría e implementación de inteligencia artificial en San Juan, Puerto Rico, en inglés y español.*
+
+## Links & Official Profiles
+
+- **Website:** [rabbithole.pro](https://rabbithole.pro) · **Capabilities:** [rabbithole.pro/capabilities](https://rabbithole.pro/capabilities/) · **Book a Call:** [rabbithole.pro/book](https://rabbithole.pro/book/)
 - **Puerto Rico (EN / ES):** [AI Consulting in Puerto Rico](https://rabbithole.pro/puerto-rico/) · [Consultoría de IA en Puerto Rico](https://rabbithole.pro/es/puerto-rico/)
-- **Research & Field Guides:** [rabbithole.pro/insights](https://rabbithole.pro/insights/) · [LLM index (`llms.txt`)](https://rabbithole.pro/llms.txt)
-- **Official Profiles:** [LinkedIn (Rabbithole AI)](https://www.linkedin.com/company/rabbithole-ai) · [Contact](https://rabbithole.pro/contact/)
+- **Research & LLM Index:** [rabbithole.pro/insights](https://rabbithole.pro/insights/) · [`llms.txt`](https://rabbithole.pro/llms.txt)
+- **Overview Video:** [Rabbithole AI 2-Minute Overview on YouTube](https://youtu.be/L1qu4PjyTpw)
+- **Official Profiles:** [LinkedIn](https://www.linkedin.com/company/rabbithole-consulting-llc/) · [X (@rabbithole_labs)](https://x.com/rabbithole_labs) · [Instagram (@rabbitholeio)](https://www.instagram.com/rabbitholeio/) · [YouTube (@rabbithole_pro)](https://www.youtube.com/@rabbithole_pro) · [Clutch](https://clutch.co/profile/rabbithole-ai)
+- **Contact:** `team@rabbithole.pro` · `+1 787-663-8987` · `1666 Ponce de León Ave, San Juan, PR 00909`
 
 ---
 
-## Products — Postkey
+## Products: Postkey
 
 Makers of **[Postkey](https://postkey.pro)** (`postkey.pro`): agentic Instagram DM automation, multi-network post scheduling, video editing, and a remote MCP server over the official Instagram API.
 
