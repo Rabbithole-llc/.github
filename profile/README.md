@@ -4,6 +4,7 @@
 
 ## Core Capabilities
 
+- **[Enterprise AI Consultancy & Implementation (United States)](https://rabbithole.pro/capabilities/enterprise-ai/):** Founder-led forward-deployed AI engineering across U.S. enterprises and growth-stage teams — audits, custom agents, Claude & MCP operating models, and 100% client-owned code.
 - **[AI Consulting & Opportunity Audits](https://rabbithole.pro/capabilities/ai-consulting/):** Workflow audits, data and permission readiness, expert-graded evaluation criteria, and build-ready technical blueprints.
 - **[Custom AI Agents & Production Workflows](https://rabbithole.pro/capabilities/ai-agents/):** Production agents across operations, sales, support, finance, hiring, reporting, and back office, engineered with least-privilege access controls and human approval gates.
 - **[Claude & Enterprise AI Deployment](https://rabbithole.pro/capabilities/claude-deployment/):** Shared company context layers, written skills, custom MCP tool integrations, and parallel agent workflows.
